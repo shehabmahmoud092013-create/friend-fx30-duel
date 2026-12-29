@@ -1,0 +1,62 @@
+{
+  "blackhole": {
+    "sounds": [
+      "friendfx:blackhole"
+    ]
+  },
+  "stop": {
+    "sounds": [
+      "friendfx:stop"
+    ]
+  },
+  "jackpot": {
+    "sounds": [
+      "friendfx:jackpot"
+    ]
+  },
+  "charge": {
+    "sounds": [
+      "friendfx:charge"
+    ]
+  },
+  "boom": {
+    "sounds": [
+      "friendfx:boom"
+    ]
+  },
+  "leave": {
+    "sounds": [
+      "friendfx:leave"
+    ]
+  },
+  "cash": {
+    "sounds": [
+      "friendfx:cash"
+    ]
+  },
+  "royal": {
+    "sounds": [
+      "friendfx:royal"
+    ]
+  },
+  "siren": {
+    "sounds": [
+      "friendfx:siren"
+    ]
+  },
+  "punch": {
+    "sounds": [
+      "friendfx:punch"
+    ]
+  },
+  "beam": {
+    "sounds": [
+      "friendfx:beam"
+    ]
+  },
+  "thunder": {
+    "sounds": [
+      "friendfx:thunder"
+    ]
+  }
+}
